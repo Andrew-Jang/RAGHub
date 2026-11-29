@@ -188,6 +188,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for detailed guidelines.
 | Gitana.io | Content platform for editorial approval and scheduled deployment of trained data sets to RAG vector DBs | [Website](https://gitana.io/) | - | - | - |
 | Chonkie   | No-nonsense, lightweight and fast RAG chunking library | [Website](https://chonkie.ai/) | [GitHub](https://github.com/chonkie-inc/chonkie) | [![GitHub stars](https://img.shields.io/github/stars/chonkie-inc/chonkie?style=social)](https://github.com/chonkie-inc/chonkie) | 1h ago |
 | pdfmux | PDF-to-Markdown extraction with per-page confidence scoring and self-healing fallback. Built-in MCP server, LangChain + LlamaIndex loaders. #2 on opendataloader-bench. | [Website](https://pdfmux.com) | [GitHub](https://github.com/NameetP/pdfmux) | [![GitHub stars](https://img.shields.io/github/stars/NameetP/pdfmux?style=social)](https://github.com/NameetP/pdfmux) | 1d ago |
+| docs-to-rag | Docs site to RAG-ready Markdown chunks, split at headings, code blocks kept whole | [Website](https://tools.leerio.app) | [GitHub](https://github.com/librevlad/docs-to-rag) | [![GitHub stars](https://img.shields.io/github/stars/librevlad/docs-to-rag?style=social)](https://github.com/librevlad/docs-to-rag) | ![GitHub last commit](https://img.shields.io/github/last-commit/librevlad/docs-to-rag) |
 
 ## RAG Projects
 
