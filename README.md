@@ -224,6 +224,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for detailed guidelines.
 | Tensorlake                         | Document parsing for citable, traceable RAG systems. Extracts text, tables, and images while maintaining complex layouts, attaching bounding box coordinates, and supporting structured output | [Website](https://www.tensorlake.ai/) | [Github](https://github.com/tensorlakeai) | ![Github stars](https://img.shields.io/github/stars/tensorlakeai/indexify?style=social) | 2d ago|
 | KV Cache Store                       | Hosted KV-cache artifact registry plus open-source Rust CLI. Precompute attention states once, verify bit-exact, and reuse across RAG and long-context prompts to cut prefill cost and latency. | [Website](https://kvcachestore.com) | [GitHub](https://github.com/kvcachestore/kvcdn) | ![GitHub stars](https://img.shields.io/github/stars/kvcachestore/kvcdn?style=social) | - |
 | FastRAG | Starter kit for shipping RAG apps fast with Next.js, Pinecone & LangChain pre-configured. | [Website](https://www.fastrag.live/) | Closed-source | - | - |
+| Advanced Hybrid RAG | Hybrid BM25 and vector retrieval with reranking and page cited answers. | - | [GitHub](https://github.com/ShashankS1011/advanced-hybrid-rag) | ![GitHub stars](https://img.shields.io/github/stars/ShashankS1011/advanced-hybrid-rag?style=social) | Dec 27, 2026 |
 
 ## RAG Resources and Sites
 
